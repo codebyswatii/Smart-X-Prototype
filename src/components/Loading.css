@@ -1,0 +1,433 @@
+.loading-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  overflow: hidden;
+}
+
+.loading-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(circle at 20% 80%, rgba(46, 204, 113, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(39, 174, 96, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 40% 40%, rgba(46, 204, 113, 0.05) 0%, transparent 50%);
+  animation: backgroundPulse 4s ease-in-out infinite;
+}
+
+@keyframes backgroundPulse {
+  0%, 100% {
+    opacity: 0.3;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+.loading-content {
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+.loading-icon {
+  position: relative;
+  width: 150px;
+  height: 150px;
+  margin: 0 auto 40px;
+  filter: drop-shadow(0 10px 30px rgba(46, 204, 113, 0.3));
+}
+
+.trash-bin {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 80px;
+  height: 80px;
+  animation: binFloat 3s ease-in-out infinite;
+}
+
+@keyframes binFloat {
+  0%, 100% {
+    transform: translate(-50%, -50%) translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translate(-50%, -50%) translateY(-8px) rotate(2deg);
+  }
+}
+
+.bin-lid {
+  width: 85px;
+  height: 20px;
+  background: linear-gradient(135deg, #2c3e50, #34495e);
+  border: 3px solid #2c3e50;
+  border-radius: 8px 8px 0 0;
+  position: relative;
+  margin-bottom: 3px;
+  box-shadow: 
+    inset 0 2px 4px rgba(255, 255, 255, 0.2),
+    0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.bin-handle {
+  width: 12px;
+  height: 12px;
+  background: linear-gradient(135deg, #2c3e50, #34495e);
+  border-radius: 50%;
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  box-shadow: 
+    inset 0 2px 4px rgba(255, 255, 255, 0.3),
+    0 2px 4px rgba(0, 0, 0, 0.3);
+  animation: handleGlow 2s ease-in-out infinite;
+}
+
+@keyframes handleGlow {
+  0%, 100% {
+    box-shadow: 
+      inset 0 2px 4px rgba(255, 255, 255, 0.3),
+      0 2px 4px rgba(0, 0, 0, 0.3);
+  }
+  50% {
+    box-shadow: 
+      inset 0 2px 4px rgba(255, 255, 255, 0.5),
+      0 2px 4px rgba(0, 0, 0, 0.3),
+      0 0 10px rgba(46, 204, 113, 0.3);
+  }
+}
+
+.bin-body {
+  width: 80px;
+  height: 55px;
+  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+  border: 4px solid #2c3e50;
+  border-radius: 0 0 12px 12px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 
+    inset 0 4px 8px rgba(0, 0, 0, 0.1),
+    0 6px 12px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+}
+
+.bin-body::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #2ECC71, transparent);
+  animation: topGlow 2s ease-in-out infinite;
+}
+
+@keyframes topGlow {
+  0%, 100% {
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.checkmark {
+  color: #2ECC71;
+  font-size: 32px;
+  font-weight: 900;
+  text-shadow: 0 0 10px rgba(46, 204, 113, 0.5);
+  animation: checkmarkPulse 1.5s ease-in-out infinite;
+  position: relative;
+  z-index: 2;
+}
+
+.checkmark::before {
+  content: '✓';
+  position: absolute;
+  top: 0;
+  left: 0;
+  color: #27AE60;
+  animation: checkmarkGlow 2s ease-in-out infinite;
+}
+
+@keyframes checkmarkPulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.2);
+  }
+}
+
+@keyframes checkmarkGlow {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(1.1);
+  }
+  50% {
+    opacity: 0.6;
+    transform: scale(1.3);
+  }
+}
+
+.recycling-arrows {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.arrow {
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  border: 4px solid transparent;
+  border-top: 4px solid #2ECC71;
+  border-right: 4px solid #2ECC71;
+  border-radius: 50% 0 0 0;
+  filter: drop-shadow(0 0 8px rgba(46, 204, 113, 0.4));
+}
+
+.arrow::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  width: 8px;
+  height: 8px;
+  background: #2ECC71;
+  border-radius: 50%;
+  box-shadow: 0 0 6px rgba(46, 204, 113, 0.6);
+}
+
+.arrow-1 {
+  top: 15px;
+  right: 15px;
+  transform: rotate(45deg);
+  animation: arrowRotate 2s linear infinite;
+}
+
+.arrow-2 {
+  bottom: 15px;
+  right: 15px;
+  transform: rotate(135deg);
+  animation: arrowRotate 2s linear infinite 0.67s;
+}
+
+.arrow-3 {
+  bottom: 15px;
+  left: 15px;
+  transform: rotate(225deg);
+  animation: arrowRotate 2s linear infinite 1.33s;
+}
+
+@keyframes arrowRotate {
+  0% {
+    opacity: 0.4;
+    transform: rotate(45deg) scale(0.7);
+    filter: drop-shadow(0 0 4px rgba(46, 204, 113, 0.2));
+  }
+  25% {
+    opacity: 0.8;
+    transform: rotate(45deg) scale(1.1);
+    filter: drop-shadow(0 0 12px rgba(46, 204, 113, 0.6));
+  }
+  50% {
+    opacity: 1;
+    transform: rotate(45deg) scale(1.3);
+    filter: drop-shadow(0 0 16px rgba(46, 204, 113, 0.8));
+  }
+  75% {
+    opacity: 0.8;
+    transform: rotate(45deg) scale(1.1);
+    filter: drop-shadow(0 0 12px rgba(46, 204, 113, 0.6));
+  }
+  100% {
+    opacity: 0.4;
+    transform: rotate(45deg) scale(0.7);
+    filter: drop-shadow(0 0 4px rgba(46, 204, 113, 0.2));
+  }
+}
+
+.arrow-2 {
+  animation-name: arrowRotate2;
+}
+
+.arrow-3 {
+  animation-name: arrowRotate3;
+}
+
+@keyframes arrowRotate2 {
+  0% {
+    opacity: 0.4;
+    transform: rotate(135deg) scale(0.7);
+    filter: drop-shadow(0 0 4px rgba(46, 204, 113, 0.2));
+  }
+  25% {
+    opacity: 0.8;
+    transform: rotate(135deg) scale(1.1);
+    filter: drop-shadow(0 0 12px rgba(46, 204, 113, 0.6));
+  }
+  50% {
+    opacity: 1;
+    transform: rotate(135deg) scale(1.3);
+    filter: drop-shadow(0 0 16px rgba(46, 204, 113, 0.8));
+  }
+  75% {
+    opacity: 0.8;
+    transform: rotate(135deg) scale(1.1);
+    filter: drop-shadow(0 0 12px rgba(46, 204, 113, 0.6));
+  }
+  100% {
+    opacity: 0.4;
+    transform: rotate(135deg) scale(0.7);
+    filter: drop-shadow(0 0 4px rgba(46, 204, 113, 0.2));
+  }
+}
+
+@keyframes arrowRotate3 {
+  0% {
+    opacity: 0.4;
+    transform: rotate(225deg) scale(0.7);
+    filter: drop-shadow(0 0 4px rgba(46, 204, 113, 0.2));
+  }
+  25% {
+    opacity: 0.8;
+    transform: rotate(225deg) scale(1.1);
+    filter: drop-shadow(0 0 12px rgba(46, 204, 113, 0.6));
+  }
+  50% {
+    opacity: 1;
+    transform: rotate(225deg) scale(1.3);
+    filter: drop-shadow(0 0 16px rgba(46, 204, 113, 0.8));
+  }
+  75% {
+    opacity: 0.8;
+    transform: rotate(225deg) scale(1.1);
+    filter: drop-shadow(0 0 12px rgba(46, 204, 113, 0.6));
+  }
+  100% {
+    opacity: 0.4;
+    transform: rotate(225deg) scale(0.7);
+    filter: drop-shadow(0 0 4px rgba(46, 204, 113, 0.2));
+  }
+}
+
+.loading-text h3 {
+  font-size: 2.2rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #2c3e50, #2ECC71);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0 0 15px 0;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  letter-spacing: 1px;
+}
+
+.loading-text p {
+  font-size: 1.1rem;
+  color: #7f8c8d;
+  margin: 0;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  position: relative;
+}
+
+.loading-text p::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 30px;
+  height: 2px;
+  background: linear-gradient(135deg, #2ECC71, #27AE60);
+  border-radius: 1px;
+  animation: underlineGlow 2s ease-in-out infinite;
+}
+
+@keyframes underlineGlow {
+  0%, 100% {
+    width: 30px;
+    opacity: 0.6;
+  }
+  50% {
+    width: 60px;
+    opacity: 1;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .loading-icon {
+    width: 120px;
+    height: 120px;
+  }
+  
+  .trash-bin {
+    width: 65px;
+    height: 65px;
+  }
+  
+  .bin-lid {
+    width: 70px;
+    height: 16px;
+  }
+  
+  .bin-body {
+    width: 65px;
+    height: 45px;
+  }
+  
+  .checkmark {
+    font-size: 26px;
+  }
+  
+  .arrow {
+    width: 22px;
+    height: 22px;
+  }
+  
+  .arrow-1 {
+    top: 12px;
+    right: 12px;
+  }
+  
+  .arrow-2 {
+    bottom: 12px;
+    right: 12px;
+  }
+  
+  .arrow-3 {
+    bottom: 12px;
+    left: 12px;
+  }
+  
+  .loading-text h3 {
+    font-size: 1.8rem;
+  }
+  
+  .loading-text p {
+    font-size: 1rem;
+  }
+}

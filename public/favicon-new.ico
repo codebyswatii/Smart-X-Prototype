@@ -1,0 +1,53 @@
+<svg width="32" height="32" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle for better visibility -->
+  <circle cx="16" cy="16" r="15" fill="#2ECC71" opacity="0.1"/>
+  
+  <!-- Smart Bin Icon -->
+  <g transform="translate(4, 6)">
+    <!-- Main bin container -->
+    <rect x="2" y="8" width="20" height="12" fill="#ecf0f1" stroke="#bdc3c7" stroke-width="1" rx="2"/>
+    
+    <!-- Compartment dividers -->
+    <line x1="10" y1="8" x2="10" y2="20" stroke="#bdc3c7" stroke-width="1"/>
+    <line x1="18" y1="8" x2="18" y2="20" stroke="#bdc3c7" stroke-width="1"/>
+    
+    <!-- Organic waste (green leaf) -->
+    <g transform="translate(4, 10)">
+      <path d="M 2 3 Q 3 1 4 3 Q 3 4 2 3" fill="#2ECC71"/>
+      <line x1="3" y1="3" x2="3" y2="6" stroke="#27AE60" stroke-width="0.8"/>
+    </g>
+    
+    <!-- Recycling (blue arrows) -->
+    <g transform="translate(12, 10)">
+      <path d="M 1 1 L 2 0 L 3 1 L 2 2 Z" fill="#3498DB"/>
+      <path d="M 0 2 L 1 1 L 2 2 L 1 3 Z" fill="#3498DB"/>
+      <path d="M 1 3 L 2 2 L 3 3 L 2 4 Z" fill="#3498DB"/>
+    </g>
+    
+    <!-- General waste (grey can) -->
+    <g transform="translate(20, 10)">
+      <rect x="0.5" y="1" width="3" height="4" fill="#95a5a6" rx="0.3"/>
+      <rect x="0" y="0.5" width="4" height="0.8" fill="#7f8c8d" rx="0.3"/>
+    </g>
+    
+    <!-- Smart gear icon above bin -->
+    <g transform="translate(8, 2)">
+      <circle cx="4" cy="4" r="3" fill="#34495e" opacity="0.8"/>
+      <circle cx="4" cy="4" r="1.5" fill="#34495e"/>
+      <rect x="3" y="0.5" width="2" height="1" fill="#34495e"/>
+      <rect x="3" y="6.5" width="2" height="1" fill="#34495e"/>
+      <rect x="0.5" y="3" width="1" height="2" fill="#34495e"/>
+      <rect x="6.5" y="3" width="1" height="2" fill="#34495e"/>
+    </g>
+    
+    <!-- Circuit element -->
+    <g transform="translate(16, 2)">
+      <rect x="0" y="2" width="4" height="2" fill="#34495e" opacity="0.6"/>
+      <circle cx="1" cy="3" r="0.5" fill="#2ECC71"/>
+      <circle cx="3" cy="3" r="0.5" fill="#2ECC71"/>
+    </g>
+  </g>
+  
+  <!-- "X" accent -->
+  <text x="24" y="26" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#2ECC71">X</text>
+</svg>

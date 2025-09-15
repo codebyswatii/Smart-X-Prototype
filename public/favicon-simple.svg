@@ -1,0 +1,58 @@
+<svg width="32" height="32" viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg">
+  <!-- Original SmartBinX Logo -->
+  <g transform="scale(0.16) translate(0, 0)">
+    <!-- Smart Bin Graphic -->
+    <g transform="translate(10, 10)">
+      <!-- Gear Icon -->
+      <circle cx="15" cy="15" r="8" fill="#34495e" opacity="0.8"/>
+      <circle cx="15" cy="15" r="4" fill="#34495e"/>
+      <rect x="13" y="5" width="4" height="2" fill="#34495e"/>
+      <rect x="13" y="23" width="4" height="2" fill="#34495e"/>
+      <rect x="5" y="13" width="2" height="4" fill="#34495e"/>
+      <rect x="23" y="13" width="2" height="4" fill="#34495e"/>
+      
+      <!-- Circuit Board Element -->
+      <rect x="25" y="12" width="8" height="6" fill="#34495e" opacity="0.6"/>
+      <circle cx="27" cy="14" r="1" fill="#2ECC71"/>
+      <circle cx="31" cy="16" r="1" fill="#2ECC71"/>
+      
+      <!-- Small Green Bin -->
+      <rect x="5" y="25" width="8" height="12" fill="#2ECC71" rx="1"/>
+      <path d="M 5 25 Q 9 20 13 25" fill="#27AE60"/>
+      
+      <!-- Curved Line -->
+      <path d="M 13 31 Q 20 25 25 30" stroke="#3498DB" stroke-width="2" fill="none"/>
+      
+      <!-- Large Multi-compartment Bin -->
+      <rect x="25" y="25" width="25" height="20" fill="#ecf0f1" stroke="#bdc3c7" stroke-width="1" rx="2"/>
+      
+      <!-- Compartment Dividers -->
+      <line x1="33" y1="25" x2="33" y2="45" stroke="#bdc3c7" stroke-width="1"/>
+      <line x1="41" y1="25" x2="41" y2="45" stroke="#bdc3c7" stroke-width="1"/>
+      
+      <!-- Organic Waste Icon (Green Leaf) -->
+      <g transform="translate(27, 30)">
+        <path d="M 2 4 Q 4 2 6 4 Q 4 6 2 4" fill="#2ECC71"/>
+        <line x1="4" y1="4" x2="4" y2="8" stroke="#27AE60" stroke-width="1"/>
+      </g>
+      
+      <!-- Recycling Icon (Blue Arrows) -->
+      <g transform="translate(35, 30)">
+        <path d="M 2 2 L 4 0 L 6 2 L 4 4 Z" fill="#3498DB"/>
+        <path d="M 0 4 L 2 2 L 4 4 L 2 6 Z" fill="#3498DB"/>
+        <path d="M 2 6 L 4 4 L 6 6 L 4 8 Z" fill="#3498DB"/>
+      </g>
+      
+      <!-- General Waste Icon (Grey Can) -->
+      <g transform="translate(43, 30)">
+        <rect x="1" y="2" width="4" height="6" fill="#95a5a6" rx="0.5"/>
+        <rect x="0.5" y="1.5" width="5" height="1" fill="#7f8c8d" rx="0.5"/>
+      </g>
+    </g>
+    
+    <!-- Text -->
+    <text x="70" y="25" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#2c3e50">SmartBin</text>
+    <text x="140" y="25" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#2ECC71">X</text>
+    <text x="70" y="40" font-family="Inter, sans-serif" font-size="10" font-weight="400" fill="#7f8c8d">Next-Gen Waste Management</text>
+  </g>
+</svg>
